@@ -1,4 +1,5 @@
 # AgroLens
+<img width="1906" height="956" alt="Снимок экрана — 2026-12-04 в 22 31 54" src="https://github.com/user-attachments/assets/9020b57f-23e7-44b9-9330-c1741683d19b" />
 
 Geo-AI agronomy assistant: draw a field on the map, and an LLM agent calls
 read-only MCP tools (soil, agro-climate, crop suitability) built on free open data.
